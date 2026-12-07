@@ -13,7 +13,7 @@
   --blue: #209dd7;
   --blue-dark: #127cad;
   --ink: #141c25;
-  --muted: #65717d;
+  --muted: #53616d;
   --line: #e8edf1;
 }
 
@@ -115,7 +115,7 @@ a {
   border-radius: 999px;
   background: var(--blue);
   color: #fff;
-  font-size: 13px;
+  font-size: 18.2px;
   font-weight: 700;
   transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
 }
@@ -225,7 +225,7 @@ h3 {
 
 .hero-subtitle {
   margin-bottom: 0;
-  color: #596a77;
+  color: #4e5e69;
   font-size: clamp(18px, 2vw, 21px);
   letter-spacing: -0.025em;
 }
@@ -235,7 +235,7 @@ h3 {
   align-items: center;
   gap: 10px;
   margin-top: 66px;
-  color: #667580;
+  color: #52616b;
   font-size: 12px;
   font-weight: 600;
   transition: color 160ms ease;
@@ -268,7 +268,7 @@ h3 {
   display: flex;
   align-items: center;
   gap: 11px;
-  color: #74828b;
+  color: #56636d;
   font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -354,7 +354,7 @@ h3 {
 
 .feature-copy p {
   margin-bottom: 16px;
-  color: #687681;
+  color: #52616b;
   font-size: 14px;
   line-height: 1.8;
 }
@@ -431,7 +431,7 @@ h3 {
 
 .visual-status {
   gap: 6px;
-  color: #75848e;
+  color: #5d6a73;
   font-size: 9px;
 }
 
@@ -472,7 +472,7 @@ h3 {
 
 .visual-content > p {
   margin-bottom: 17px;
-  color: #89959e;
+  color: #596771;
   font-size: 10px;
 }
 
@@ -509,7 +509,7 @@ h3 {
 }
 
 .audio-time {
-  color: #81909a;
+  color: #5c6972;
   font-size: 8px;
 }
 
@@ -551,7 +551,7 @@ h3 {
 
 .visual-ai-card small {
   margin-top: 3px;
-  color: #87949c;
+  color: #58656e;
   font-size: 8px;
 }
 
@@ -631,7 +631,7 @@ h3 {
 
 .method-number,
 .plan-index {
-  color: #a4afb6;
+  color: #64717a;
   font-family: "Manrope", sans-serif;
   font-size: 10px;
   font-weight: 700;
@@ -648,7 +648,7 @@ h3 {
 .method-card p {
   max-width: 300px;
   margin-bottom: 0;
-  color: #74818a;
+  color: #53616b;
   font-size: 12px;
   line-height: 1.7;
 }
@@ -678,7 +678,7 @@ h3 {
   padding: 11px 16px;
   border-radius: 7px;
   background: #f3f9fb;
-  color: #61717c;
+  color: #53616b;
   font-size: 12px;
 }
 
@@ -721,7 +721,7 @@ h3 {
 .comparison-head {
   min-height: 54px;
   background: #fbfcfd;
-  color: #71808a;
+  color: #53616b;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -761,7 +761,7 @@ h3 {
 
 .comparison-row > div {
   gap: 11px;
-  color: #77838c;
+  color: #53616b;
 }
 
 .comparison-row > div + div {
@@ -838,7 +838,7 @@ h3 {
 }
 
 .plan-index {
-  color: #93cde4;
+  color: #648293;
 }
 
 .plan-heading h3 {
@@ -848,7 +848,7 @@ h3 {
 }
 
 .plan-heading h3 span {
-  color: #687681;
+  color: #53616b;
   font-size: 14px;
   font-weight: 500;
   letter-spacing: -0.02em;
@@ -856,7 +856,7 @@ h3 {
 
 .plan-description {
   margin: 12px 0 0 34px;
-  color: #7a8790;
+  color: #53616b;
   font-size: 12px;
 }
 
@@ -902,7 +902,7 @@ h3 {
   margin: 23px -32px 0;
   padding: 14px 32px;
   background: #f8fafb;
-  color: #74818a;
+  color: #53616b;
   font-size: 10px;
 }
 
@@ -941,7 +941,7 @@ h3 {
   align-items: center;
   gap: 8px;
   margin-top: 36px;
-  color: #74818a;
+  color: #53616b;
   font-size: 11px;
 }
 
@@ -998,7 +998,7 @@ h3 {
 .faq-item > p {
   max-width: 580px;
   margin: -1px 40px 20px 0;
-  color: #6f7d87;
+  color: #53616b;
   font-size: 12px;
   line-height: 1.8;
 }
@@ -1026,7 +1026,7 @@ h3 {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  color: #588093;
+  color: #476b7a;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.09em;
@@ -1054,7 +1054,7 @@ h3 {
   position: relative;
   z-index: 1;
   margin: 13px 0 23px;
-  color: #71818b;
+  color: #53616b;
   font-size: 13px;
 }
 
@@ -1070,7 +1070,7 @@ h3 {
   border-radius: 6px;
   background: var(--blue);
   color: white;
-  font-size: 12px;
+  font-size: 16.8px;
   font-weight: 700;
   transition: background 170ms ease, transform 170ms ease, box-shadow 170ms ease;
 }
@@ -1113,7 +1113,7 @@ h3 {
 
 .copyright {
   margin: 0;
-  color: #89949a;
+  color: #58656e;
   font-size: 10px;
 }
 
@@ -1124,7 +1124,7 @@ h3 {
 }
 
 .social-block > span {
-  color: #7d8991;
+  color: #53616b;
   font-size: 10px;
 }
 
@@ -1141,7 +1141,7 @@ h3 {
   place-items: center;
   border: 1px solid #e8edf0;
   border-radius: 50%;
-  color: #687781;
+  color: #53616b;
   transition: border-color 150ms ease, color 150ms ease, background 150ms ease;
 }
 
@@ -1152,8 +1152,8 @@ h3 {
 }
 
 .social-links svg {
-  width: 13px;
-  height: 13px;
+  width: 18.2px;
+  height: 18.2px;
 }
 
 :focus-visible {
@@ -1508,7 +1508,8 @@ h3 {
   .closing-cta {
     gap: 9px;
     padding: 0 14px;
-    font-size: 10px;
+    max-width: 100%;
+    font-size: 14px;
   }
 
   .site-footer {
@@ -1541,6 +1542,111 @@ h3 {
 
   .social-block > span {
     font-size: 9px;
+  }
+}
+
+@media (max-width: 768px) {
+  html,
+  body {
+    min-width: 0;
+  }
+
+  .header-cta {
+    max-width: calc(100% - 86px);
+    font-size: 15.4px;
+  }
+
+  .header-cta > span {
+    min-width: 0;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+  }
+
+  .section-heading > p {
+    font-size: 14px;
+  }
+
+  .section-kicker {
+    font-size: 11px;
+  }
+
+  .feature-copy p {
+    font-size: 15px;
+  }
+
+  .feature-copy p.feature-lead {
+    font-size: 20px;
+  }
+
+  .method-card h3 {
+    font-size: 17px;
+  }
+
+  .method-card p {
+    font-size: 15px;
+  }
+
+  .daily-practice {
+    font-size: 13px;
+  }
+
+  .comparison-head,
+  .comparison-row {
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  }
+
+  .comparison-head {
+    font-size: 11px;
+  }
+
+  .comparison-row {
+    font-size: 13px;
+  }
+
+  .comparison-head > span,
+  .comparison-row > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .plan-description {
+    font-size: 14px;
+  }
+
+  .plan-card li {
+    font-size: 14px;
+  }
+
+  .plan-footnote {
+    font-size: 12px;
+  }
+
+  .faq-item summary {
+    font-size: 15px;
+  }
+
+  .faq-item summary > span:first-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .faq-item > p {
+    font-size: 14px;
+  }
+
+  .closing-card > p {
+    font-size: 14px;
+  }
+
+  .copyright,
+  .social-block > span {
+    font-size: 11px;
   }
 }
 
