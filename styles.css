@@ -460,15 +460,65 @@ h3 {
 
 .plans-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: stretch;
-  gap: 20px;
-  width: min(100%, 940px);
-  margin: 24px auto 0;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  width: min(100%, 580px);
+  margin: 22px auto 0;
+}
+
+.plan-toggle {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  margin: 18px auto 0;
+  padding: 4px;
+  border: 1px solid #e8edf1;
+  border-radius: 999px;
+  background: #f7f9fa;
+}
+
+.plan-toggle button {
+  min-height: 38px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #53616b;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 180ms ease, color 180ms ease, box-shadow 180ms ease;
+}
+
+.plan-toggle button[aria-pressed="true"] {
+  background: var(--blue);
+  color: #fff;
+  box-shadow: 0 2px 6px rgb(32 157 215 / 20%);
+}
+
+.plan-card[hidden] {
+  display: none;
+}
+
+.plan-card.is-visible {
+  animation: plan-card-enter 240ms ease both;
+}
+
+@keyframes plan-card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .plan-card {
   position: relative;
+  width: 100%;
   padding: 31px 32px 0;
   overflow: hidden;
   border: 1px solid #e5ebef;
@@ -758,7 +808,7 @@ h3 {
 
 .social-block > span {
   color: #53616b;
-  font-size: 10px;
+  font-size: 15px;
 }
 
 .social-links {
@@ -769,8 +819,8 @@ h3 {
 
 .social-links a {
   display: grid;
-  width: 31px;
-  height: 31px;
+  width: 40px;
+  height: 40px;
   place-items: center;
   border: 1px solid #e8edf0;
   border-radius: 50%;
@@ -785,8 +835,8 @@ h3 {
 }
 
 .social-links svg {
-  width: 18.2px;
-  height: 18.2px;
+  width: 24px;
+  height: 24px;
 }
 
 :focus-visible {
@@ -976,9 +1026,16 @@ h3 {
   }
 
   .plans-grid {
-    grid-template-columns: 1fr;
-    gap: 15px;
-    margin-top: 16.5px;
+    margin-top: 18px;
+  }
+
+  .plan-toggle {
+    margin-top: 15px;
+  }
+
+  .plan-toggle button {
+    min-height: 36px;
+    padding: 0 16px;
   }
 
   .plan-card {
@@ -1077,7 +1134,7 @@ h3 {
   }
 
   .social-block > span {
-    font-size: 9px;
+    font-size: 16.5px;
   }
 }
 
@@ -1163,9 +1220,29 @@ h3 {
     font-size: 14px;
   }
 
-  .copyright,
-  .social-block > span {
+  .copyright {
     font-size: 11px;
+  }
+
+  .social-block > span {
+    font-size: 16.5px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-copy h1 {
+    font-size: clamp(30px, 8.2vw, 32px);
+    line-height: 1.08;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(21px, 5.65vw, 22px);
+    line-height: 1.15;
+  }
+
+  .closing-card h2 {
+    font-size: clamp(17px, 4.6vw, 18px);
+    line-height: 1.15;
   }
 }
 
@@ -1175,5 +1252,6 @@ h3 {
   *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }
